@@ -30,7 +30,5 @@ financeurs:
     logo: reaap.jpg
   - name: "MSA"
     logo: msa.jpg    
-  - name: "Région IDF"
-    logo: region.png
 ---
 
