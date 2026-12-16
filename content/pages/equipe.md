@@ -4,9 +4,6 @@ slug: equipe
 title: Notre équipe
 description: Découvrez les membres de notre équipe. Chaque membre de notre équipe apporte une contribution unique et précieuse à notre mission.
 people:
-  - name: DUSSART Nora
-    role: Présidente de l'association
-    bio:  Co-fondatrice de l’association, psychologue clinicienne et ancienne intervenante.
   - name: DAUBOURG Véronique
     role: Trésorière de l'association
     bio: "Co-fondatrice de l'association, psychologue en milieu scolaire et ancienne intervenante."
